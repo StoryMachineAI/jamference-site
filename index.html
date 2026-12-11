@@ -389,6 +389,10 @@
     text-wrap: balance;
   }
   .sealed.revealed p + p { margin-top: 0.75rem; }
+  .sealed.revealed .must-note { margin: 1rem 0; }
+  .sealed.revealed .must-note + .kicker { margin-top: 1rem; }
+  .sealed.revealed ul { margin: 0.4rem 0 1rem; padding-left: 1.2rem; font-size: 0.9375rem; }
+  .sealed.revealed ul li + li { margin-top: 0.45rem; }
 
   /* ---------- lucky cat (pure CSS maneki-neko) ---------- */
 
@@ -989,10 +993,20 @@
       <p>But any take on tiny worlds is fair game: a dollhouse, an ant colony, a world in a bottle, a diorama that comes alive at night, or being the giant looking down on it all. The theme is a launchpad, not a leash. Nobody is checking your homework against a definition.</p>
 
       <div class="sealed revealed">
-        <p class="kicker">Restriction: revealed</p>
+        <p class="kicker">The bell has rung &middot; Restriction revealed</p>
         <p class="reveal-title">Witty Narrator</p>
-        <p>Your game must have a narrator, and they need to be funny. A voice that comments on what the player is doing, what the tiny world is up to, or both. It can be spoken, written on screen, or both.</p>
-        <p>And unlike the theme, the restriction is <strong>mandatory</strong>.</p>
+        <p>Your game must have a narrator with something to say. Have them comment on what the player does, tease them when they fail, cheer them on when they win, or wander off on a tangent about the tiny world they live in. Narrators can be dry, cheeky, smug, warm or completely unhinged. The only thing they can't be is boring.</p>
+        <div class="must-note">
+          <p class="kicker">It has to be voiced</p>
+          <p>The player should hear your narrator, not just read them. A text box alone doesn't count. Record your own voice, rope in a friend, or let AI do the talking.</p>
+        </div>
+        <p class="kicker">Great places to get a voice</p>
+        <ul>
+          <li><a href="https://elevenlabs.io/" target="_blank" rel="noopener">ElevenLabs</a>: some of the most expressive AI voices around, and they're great for a narrator with personality.</li>
+          <li><a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noopener">Kokoro</a> and <a href="https://github.com/rhasspy/piper" target="_blank" rel="noopener">Piper</a>: free, open text-to-speech models you can run on your own machine.</li>
+          <li>The browser's built-in <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API" target="_blank" rel="noopener">Web Speech API</a>: free, needs no setup, and can generate lines live in web builds. It even works for a narrator that reacts in real time.</li>
+        </ul>
+        <p>Like the theme, how you use it is up to you. Unlike the theme, the restriction is <strong>mandatory</strong>. Now go make someone narrate your tiny world.</p>
       </div>
     </div>
   </section>
@@ -1141,7 +1155,7 @@
   <div class="wrap">
     <ul>
       <li><b>Community &amp; announcements</b> <a href="https://discord.gg/Z99aJaBMQj" target="_blank" rel="noopener">discord.gg/Z99aJaBMQj</a></li>
-      <li><b>Restriction</b> Witty Narrator. Your game needs a narrator with a sense of humour.</li>
+      <li><b>Restriction</b> Witty Narrator. Your game needs a voiced narrator with something to say.</li>
       <li><b>Submissions</b> Open 11 December, closing hard at the deadline on 18 December.</li>
       <li><b>Previous jams</b> <a href="previous-jams.html">See every past theme, restriction and entry</a></li>
     </ul>
